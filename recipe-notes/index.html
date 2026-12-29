@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff"><title>조합법 수첩 · Recipe Notes</title>
+<meta name="description" content="마인크래프트 자바 26.4.1의 조합법 2,107개를 찾아보세요. 제작대, 제련, 석재 절단, 대장장이 작업과 양조법부터 재료별 사용처와 제작 수량 계산까지.">
+<link rel="icon" href="logo.png"><link rel="preload" as="font" type="font/woff2" crossorigin href="galmuri.woff2">
+<link rel="stylesheet" href="style.css"><script src="data.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="./"><img src="logo.png" width="38" height="38" alt="">Recipe Notes</a>
+<nav aria-label="수첩"><button data-tab="0"><i data-icon="book"></i>조합법</button><button data-tab="1"><i data-icon="box"></i>아이템 도감</button><button data-tab="2"><i data-icon="craft"></i>제작 목록 <b id="cartCount" hidden></b></button></nav>
+<button class="saved" data-tab="3"><i data-icon="mark"></i>저장함 <b id="total">0</b></button>
+</div></header>
+<section class="land"><div class="wrap">
+<div class="edition"><span></span>JAVA EDITION &nbsp;26.4.1</div>
+<h1>조합법 수첩</h1>
+<div class="search"><i data-icon="search"></i><input type="text" id="q" autocomplete="off" aria-label="도감 검색" placeholder="결과물, 재료, 영문 ID 검색"><button id="clear" aria-label="검색어 지우기" hidden>×</button><kbd>/</kbd></div>
+</div></section>
+<main class="wrap"><div id="controls"></div><div id="tools"></div><div id="results" role="status" class="sr"></div><div id="match"></div><section id="cards" aria-label="검색 결과"></section>
+<button id="more" hidden>더 보기</button>
+<noscript>도감을 사용하려면 자바스크립트를 켜 주세요.</noscript></main>
+<footer><div class="wrap"><div><strong>Recipe Notes</strong> · Java Edition 26.4.1<p>비공식 팬 도감입니다. Mojang 및 Microsoft와 관련이 없습니다.</p></div><div><a href="../">도감 모음</a><a href="../mob-notes/">몹 탐험 수첩</a><button data-info>자료 출처</button></div></div></footer>
+<button id="top" hidden aria-label="맨 위로"><i data-icon="up"></i></button>
+<dialog id="detail" aria-labelledby="heading"><section id="inner"></section></dialog><div id="message" role="status"></div>
+</body></html>

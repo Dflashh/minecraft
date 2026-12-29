@@ -4,6 +4,7 @@
 
 | 도감 | 설명 | 소스 |
 | --- | --- | --- |
+| [조합법 수첩](https://dflashh.github.io/minecraft/recipe-notes/) | 자바 에디션 26.4.1 기본 조합법 2,107개, 아이템별 사용처와 재료 합산 | [recipe-notes](./recipe-notes/) |
 | [몹 탐험 수첩](https://dflashh.github.io/minecraft/mob-notes/) | 자바 에디션 26.4.1 몹 91종의 출현 장소, 드랍 확률과 조합법 | [mob-notes](./mob-notes/) |
 
 ## 도감 추가하기

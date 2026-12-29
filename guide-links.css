@@ -1,19 +1,49 @@
-.guide-links{background:#fff;border-bottom:1px solid var(--edge)}
-.guide-links .wrap{display:flex;align-items:center;gap:clamp(16px,2.4vw,34px)}
-.guide-links a{min-height:46px;display:flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600}
-.guide-links img{width:22px;height:22px;image-rendering:pixelated}
-.guide-links a:first-child{color:var(--green);position:relative;padding-right:20px}
-.guide-links a:first-child::after{content:"";position:absolute;right:0;height:17px;border-right:1px solid var(--edge)}
-.guide-links a:hover,.guide-links a:focus-visible{color:var(--green);text-decoration:underline;text-underline-offset:4px}
-@media(max-width:660px){
-.guide-links .wrap{gap:0;justify-content:space-between}
-.guide-links a{font-size:14px;gap:5px;min-height:42px}
-.guide-links a:first-child{padding-right:11px;min-width:34px}
-.guide-links img{width:19px;height:19px}
-.guide-links a span{display:none}
+/* Keep the shortcuts inside the existing banner, aligned to the search field. */
+.land .wrap{padding-bottom:0}
+.land .search,.land .guide-links{width:min(515px,49%)}
+.guide-links{
+ display:grid;grid-template-columns:auto auto auto auto;gap:8px;
+ margin-top:12px;flex:none
+}
+.guide-links a{
+ display:flex;align-items:center;justify-content:center;
+ min-height:36px;padding:0 7px;white-space:nowrap;
+ background:rgb(255 255 255 / 88%);border-radius:10px;
+ box-shadow:0 2px 4px #1d22142b;
+ color:var(--ink);text-decoration:none;font-weight:700;font-size:14px
+}
+.guide-links a:first-child{color:var(--green)}
+.guide-links img,.guide-links svg{width:19px;height:19px;image-rendering:pixelated;margin-right:6px}
+.guide-links a:not(:first-child) span{margin-left:.24em}
+.guide-links a:hover,.guide-links a:focus-visible{background:#fff;color:var(--green);box-shadow:0 0 0 2px var(--green)}
+@media(max-width:1080px){
+ .guide-links span{display:none}
+ .guide-links{gap:6px;grid-template-columns:40px 1fr 1.15fr 1.4fr}
+ .guide-links svg{margin-right:0}
+}
+@media(max-width:940px){
+ .land .search,.land .guide-links{width:56%}
+ .land h1{margin:5px 0 13px}
+ .guide-links{margin-top:9px}
+ .guide-links a{min-height:34px;padding:0 3px;font-size:13px}
+ .guide-links img{margin-right:4px}
+}
+@media(max-width:670px){
+ .land .search,.land .guide-links{width:max(320px,56%);max-width:100%}
+}
+@media(max-width:610px){
+ .land.meadow{background-size:auto 143%;background-position:66% bottom}
+ .land .wrap{padding:9px 0 7px;justify-content:flex-start}
+ .land .edition{font-size:11px;line-height:15px}
+ .land h1{font-size:clamp(27px,7vw,35px);margin:3px 0 0;line-height:1.2}
+ .land .search,.land .guide-links{width:100%}
+ .land .search{margin: auto 0 0;min-height:42px;flex:none}
+ .land .search input{height:42px}
+ .guide-links{margin-top:7px;grid-template-columns:35px 1fr 1.15fr 1.4fr}
+ .guide-links a{min-height:33px;border-radius:9px}
 }
 @media(max-width:355px){
-.guide-links a{font-size:13px;gap:3px}
-.guide-links img{width:17px;height:17px}
-.guide-links a:first-child{min-width:29px;padding-right:7px}
+ .guide-links{gap:4px;grid-template-columns:32px 1fr 1.15fr 1.4fr}
+ .guide-links a{font-size:12px;padding:0 2px}
+ .guide-links img{width:16px;height:16px;margin-right:3px}
 }

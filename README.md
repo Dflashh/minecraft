@@ -1,4 +1,4 @@
-# 마인크래프트 한국어 도감 모음
+# [ 걸 동 걸 걸 걸 ]을 위한 도감집
 
 [도감 목록](https://dflashh.github.io/minecraft/)
 
@@ -6,6 +6,8 @@
 | --- | --- | --- |
 | [조합법 수첩](https://dflashh.github.io/minecraft/recipe-notes/) | 자바 에디션 26.4.1 기본 조합법 2,107개, 아이템별 사용처와 재료 합산 | [recipe-notes](./recipe-notes/) |
 | [몹 탐험 수첩](https://dflashh.github.io/minecraft/mob-notes/) | 자바 에디션 26.4.1 몹 91종의 출현 장소, 드랍 확률과 조합법 | [mob-notes](./mob-notes/) |
+| [마법 부여 수첩](https://myush1.github.io/enchantments/) | 자바 26.4.1 · 마법 부여 43종의 효과와 획득법, 장비별 조합 | myush1 |
+| [농부의 요리 수첩](https://myush1.github.io/farmers-delight/) | 농부의 기쁨 26.4 · 요리별 재료와 효과, 조합법과 대체 재료 | myush1 |
 
 ## 도감 추가하기
 
